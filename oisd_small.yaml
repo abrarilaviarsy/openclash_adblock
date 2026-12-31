@@ -1,9 +1,9 @@
-# Version: 202612301907
+# Version: 202612310210
 # Title: oisd small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
 # Entries: 71297
-# Last modified: 2026-12-30T19:07:01+0000
+# Last modified: 2026-12-31T02:10:10+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -264,6 +264,7 @@ payload:
   - DOMAIN-SUFFIX,10b68222ab.com
   - DOMAIN-SUFFIX,10bet.com
   - DOMAIN-SUFFIX,10dc04504e.com
+  - DOMAIN-SUFFIX,10e7c46519.com
   - DOMAIN-SUFFIX,10eni3ogoo.com
   - DOMAIN-SUFFIX,10f8fc8a55.com
   - DOMAIN-SUFFIX,10q6e9ne5.de
@@ -2130,7 +2131,6 @@ payload:
   - DOMAIN-SUFFIX,6aontlsdf.com
   - DOMAIN-SUFFIX,6aoodbdx94.com
   - DOMAIN-SUFFIX,6aqqzbehy.com
-  - DOMAIN-SUFFIX,6b2e6fbd65.10e7c46519.com
   - DOMAIN-SUFFIX,6b8emvi3ya.com
   - DOMAIN-SUFFIX,6b9wbbjf5s.com
   - DOMAIN-SUFFIX,6bby3wbhpm4rw2v59.cyou
